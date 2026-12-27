@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bisdee.github.io/stapelrechnung/sitemap.xml
